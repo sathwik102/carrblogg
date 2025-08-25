@@ -1,0 +1,25 @@
+{
+  "campaign": [
+    {
+      "id": "915d",
+      "name": "mustang",
+      "category": "classic cars"
+    },
+    {
+      "id": "a3e3",
+      "name": "sathwik",
+      "category": "classic cars"
+    },
+    {
+      "id": "416b",
+      "name": "Electric Car Launch 2025",
+      "category": "Electric Cars",
+      "status": "Active",
+      "startdata": "2025-08-01",
+      "endDate": "2025-09-01",
+      "budget": "50000",
+      "impressions": " 12000",
+      "clicks": "3400"
+    }
+  ]
+}
