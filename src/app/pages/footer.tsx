@@ -33,7 +33,7 @@ export default function Footer() {
           <form className="flex">
             <input
               type="email"
-              placeholder="Enter your email"
+              placeholder="Enter  your  email"
               className="w-full px-3 py-2 rounded-l-md focus:outline-none text-black"
             />
             <button
